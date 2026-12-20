@@ -10,6 +10,8 @@ This project cleans, standardizes, validates, and analyzes a messy sales dataset
   - **`Cleaning_Log`**: Complete documentation of every data issue, rows affected, fixes applied, and Task 12 summary answers.
   - **`Product_Master`**: Reference pricing sheet used for outlier verification.
   - **`Project_Brief`**: Original task guidelines and business context.
+- `Sales_Data_Cleaning_Project_Dashboard.xlsx`
+  - Extended workbook containing supporting lookup tables (`Products`, `Cities`, `Calendar`), 5 dynamic PivotTables (`Pivots`), and an interactive `Dashboard` with connected Slicers.
 
 ## Data Cleaning Steps Performed
 1. **Structure & Headers**: Removed merged title rows and trimmed extra spaces from headers.
@@ -52,31 +54,33 @@ This project cleans, standardizes, validates, and analyzes a messy sales dataset
 ## Tools Used
 - Microsoft Excel (Data Cleaning, Formulas, Tables, `SUMIF`, Data Validation)
 
+---
+
 # Karnaphuli Electronics — Sales Dashboard (Jan–Jun 2026)
 
 An interactive, executive-ready Excel sales dashboard built to analyze six months of retail performance for **Karnaphuli Electronics** across divisions, product categories, payment methods, and sales representatives.
 
-![Karnaphuli Electronics Sales Dashboard](Screenshot%202026-12-21%20030430.png)
+![Karnaphuli Electronics Sales Dashboard](dashboard-preview.png)
 
 ## Key Highlights
-* **Total Net Sales:** ৳24.25M (Jan–Jun 2026)
-* **Top Category:** Mobile (৳9.79M / 40.39% of total revenue)
-* **Top Division:** Chattogram (38.63%), followed by Dhaka (26.17%)
-* **Payment Breakdown:** bKash (29.53%), Card (23.96%), Nagad (23.62%), Cash on Delivery (22.90%)
-* **Top Sales Reps:** Sharmin Akter (৳5.22M) and Rony Barua (৳5.21M)
+- **Total Net Sales:** ৳24.25M (Jan–Jun 2026)
+- **Top Category:** Mobile (৳9.79M / 40.39% of total revenue)
+- **Top Division:** Chattogram (38.63%), followed by Dhaka (26.17%)
+- **Payment Breakdown:** bKash (29.53%), Card (23.96%), Nagad (23.62%), Cash on Delivery (22.90%)
+- **Top Sales Reps:** Sharmin Akter (৳5.22M) and Rony Barua (৳5.21M)
 
-## What's Inside the Workbook
-* `Sales` — Cleaned transaction dataset (`Clean_Data`)
-* `Product_Master`, `Products`, `Cities`, `Calendar` — Supporting lookup & date tables
-* `Cleaning_log` — Documentation of data cleaning steps (fixing trailing spaces/inconsistencies such as `bKash` vs `Bkash`, removing blanks)
-* `Pivots` — 5 dynamic PivotTables powering all charts
-* `Dashboard` — Interactive view featuring 3 connected slicers (**City**, **Category**, **Quarter**)
+## What's Inside the Workbook (`Sales_Data_Cleaning_Project_Dashboard.xlsx`)
+- `Sales` — Cleaned transaction dataset (`Clean_Data`)
+- `Product_Master`, `Products`, `Cities`, `Calendar` — Supporting lookup & date tables
+- `Cleaning_log` — Documentation of data cleaning steps (fixing trailing spaces/inconsistencies such as `bKash` vs `Bkash`, removing blanks)
+- `Pivots` — 5 dynamic PivotTables powering all charts
+- `Dashboard` — Interactive view featuring 3 connected slicers (**City**, **Category**, **Quarter**)
 
 ## Features & Visual Design
-* Modern card-style layout with a cohesive color palette (Deep Navy `#1B365D`, Vibrant Teal `#00A896`, Warm Amber `#F39C12`, Coral `#E74C3C`)
-* Clean axis scaling displayed in **Millions**
-* Brand-aligned colors in the **Payment Method** doughnut chart (`bKash`, `Nagad`, `Card`, `COD`)
-* Full cross-filtering across all 5 charts via connected Slicers
+- Modern card-style layout with a cohesive color palette (Deep Navy `#1B365D`, Vibrant Teal `#00A896`, Warm Amber `#F39C12`, Coral `#E74C3C`)
+- Clean axis scaling displayed in **Millions**
+- Brand-aligned colors in the **Payment Method** doughnut chart (`bKash`, `Nagad`, `Card`, `COD`)
+- Full cross-filtering across all 5 charts via connected Slicers
 
 ## Tools Used
-* Microsoft Excel (PivotTables, PivotCharts, Slicers, Data Cleaning)
+- Microsoft Excel (PivotTables, PivotCharts, Slicers, Data Cleaning)
